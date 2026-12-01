@@ -22,6 +22,10 @@ import com.sun.star.beans.PropertyValue;
 import com.sun.star.lang.Locale;
 import com.sun.star.linguistic2.ProofreadingResult;
 import org.junit.Test;
+import org.languagetool.Languages;
+import org.writingtool.tools.WtOfficeTools;
+
+import java.util.ResourceBundle;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
@@ -447,6 +451,35 @@ public class MainTest {
     String input    = "Das Haus.1 Hier kommt mehr Text2. Und nochmal!3 Und schon wieder ein Satz?4 Jetzt ist aber Schluss.";
     String expected = "Das Haus.¹ Hier kommt mehr Text2. Und nochmal!¹ Und schon wieder ein Satz?¹ Jetzt ist aber Schluss.";
     assertEquals(expected, WtSingleDocument.cleanFootnotes(input));
+  }
+
+  @Test
+  public void testPtBrSupport() {
+    WritingTool prog = new WritingTool(null);
+    prog.setTestMode(true);
+    Locale ptBrLoc = new Locale("pt", "BR", "");
+    assertTrue(prog.hasLocale(ptBrLoc));
+    String testString = "Isso é um teste simples. Outra frase aqui.";
+    ProofreadingResult paRes = prog.doProofreading("1", testString, ptBrLoc, 0, testString.length(), new PropertyValue[0]);
+    assertEquals("1", paRes.aDocumentIdentifier);
+    assertEquals(0, paRes.nStartOfSentencePosition);
+    assertEquals("Isso é um teste simples. ".length(), paRes.nStartOfNextSentencePosition);
+
+    ResourceBundle bundle = WtOfficeTools.getMessageBundle(Languages.getLanguageForShortCode("pt-BR"));
+    assertEquals("Opções do WritingTool", bundle.getString("guiWtConfigWindowTitle"));
+    assertEquals("Verificar texto", bundle.getString("checkTextShortDesc"));
+    assertEquals("Português (Brasil pós-AO)", bundle.getString("pt-BR"));
+    assertEquals("Configurações técnicas:", bundle.getString("guiTechnicalSettings"));
+    assertEquals("Usar corretor ortográfico do LanguageTool", bundle.getString("guiUseLtSpellChecker"));
+    assertEquals("Adicionar perfil", bundle.getString("guiAddProfile"));
+    assertEquals("Sua língua materna:", bundle.getString("guiMotherTongue"));
+    assertEquals("Excluir o perfil atual", bundle.getString("guiDeleteProfile"));
+    assertEquals("Recolher tudo", bundle.getString("guiCollapseAll"));
+    assertEquals("Regras padrão desativadas", bundle.getString("guiDisabledDefaultRules"));
+    assertEquals("Regras opcionais ativadas", bundle.getString("guiEnabledOptionalRules"));
+
+    ResourceBundle ptPtBundle = WtOfficeTools.getMessageBundle(Languages.getLanguageForShortCode("pt-PT"));
+    assertEquals("Opções do WritingTool", ptPtBundle.getString("guiWtConfigWindowTitle"));
   }
 
 }
