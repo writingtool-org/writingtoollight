@@ -108,6 +108,7 @@
                     <value xml:lang="da">Kontrollere tekst</value>
                     <value xml:lang="gl">Comprobar</value>
                     <value xml:lang="pt">Verificar</value>
+                    <value xml:lang="pt-BR">Verificar texto</value>
                     <value xml:lang="es">Revisar el texto</value>
                     <value xml:lang="be">Спраўдзіць правапіс</value>
                     <value xml:lang="eo">Kontroli tekston</value>
@@ -146,6 +147,7 @@
                     <value xml:lang="da">Kontroller dokumentet</value>
                     <value xml:lang="gl">Volver comprobar</value>
                     <value xml:lang="pt">Voltar a verificar</value>
+                    <value xml:lang="pt-BR">Verificar novamente</value>
                     <value xml:lang="es">Volver a revisar el texto</value>
                     <value xml:lang="be">Спраўдзіць дакумент зноў</value>
                     <value xml:lang="ast">Comprobar el testu otra vuelta</value>
@@ -171,6 +173,7 @@
                     </prop>
                     <prop oor:name="Title" oor:type="xs:string">
                     <value xml:lang="en-US">Refresh Check Results</value>
+                    <value xml:lang="pt-BR">Atualizar resultados da verificação</value>
                     <value xml:lang="de">Prüfergebnisse erneuern</value>
                     <value xml:lang="ru">Обновить результаты проверки</value>
                     <value xml:lang="sv">Uppdatera språkgranskningspunkterna</value>
@@ -201,6 +204,7 @@
                     <value xml:lang="da">Indstillinger...</value>
                     <value xml:lang="gl">Configuración...</value>
                     <value xml:lang="pt">Configuração...</value>
+                    <value xml:lang="pt-BR">Opções...</value>
                     <value xml:lang="es">Configuración...</value>
                     <value xml:lang="be">Настаўленні...</value>
                     <value xml:lang="eo">Agordo...</value>
@@ -237,6 +241,7 @@
                     <value xml:lang="da">Om WritingTool</value>
                     <value xml:lang="gl">Sobre...</value>
                     <value xml:lang="pt">Sobre...</value>
+                    <value xml:lang="pt-BR">Sobre...</value>
                     <value xml:lang="es">Acerca de WritingTool</value>
                     <value xml:lang="be">Пра WritingTool</value>
                     <value xml:lang="eo">Pri...</value>
@@ -281,6 +286,7 @@
                     <value xml:lang="da">Kontrollere tekst</value>
                     <value xml:lang="gl">Comprobar</value>
                     <value xml:lang="pt">Verificar</value>
+                    <value xml:lang="pt-BR">Verificar texto</value>
                     <value xml:lang="es">Revisar el texto</value>
                     <value xml:lang="be">Спраўдзіць правапіс</value>
                     <value xml:lang="eo">Kontroli tekston</value>
@@ -319,6 +325,7 @@
                     <value xml:lang="da">Kontroller dokumentet</value>
                     <value xml:lang="gl">Volver comprobar</value>
                     <value xml:lang="pt">Voltar a verificar</value>
+                    <value xml:lang="pt-BR">Verificar novamente</value>
                     <value xml:lang="es">Volver a revisar el texto</value>
                     <value xml:lang="be">Спраўдзіць дакумент зноў</value>
                     <value xml:lang="ast">Comprobar el testu otra vuelta</value>
@@ -344,6 +351,7 @@
                     </prop>
                     <prop oor:name="Title" oor:type="xs:string">
                     <value xml:lang="en-US">Refresh Check Results</value>
+                    <value xml:lang="pt-BR">Atualizar resultados da verificação</value>
                     <value xml:lang="de">Prüfergebnisse erneuern</value>
                     <value xml:lang="ru">Обновить результат проверки</value>
                     <value xml:lang="sv">Uppdatera språkgranskningspunkterna</value>
@@ -374,6 +382,7 @@
                     <value xml:lang="da">Indstillinger...</value>
                     <value xml:lang="gl">Configuración...</value>
                     <value xml:lang="pt">Configuração...</value>
+                    <value xml:lang="pt-BR">Opções...</value>
                     <value xml:lang="es">Configuración...</value>
                     <value xml:lang="be">Настаўленні...</value>
                     <value xml:lang="eo">Agordo...</value>
@@ -410,6 +419,7 @@
                     <value xml:lang="da">Om WritingTool</value>
                     <value xml:lang="gl">Sobre...</value>
                     <value xml:lang="pt">Sobre...</value>
+                    <value xml:lang="pt-BR">Sobre...</value>
                     <value xml:lang="es">Acerca de WritingTool</value>
                     <value xml:lang="be">Пра WritingTool</value>
                     <value xml:lang="eo">Pri...</value>
@@ -469,6 +479,7 @@
                 <value xml:lang="br">Yezhadur (WritingTool)</value>
                 <value xml:lang="fr">Grammaire (WritingTool)</value>
                 <value xml:lang="pt">Gramática</value>
+                <value xml:lang="pt-BR">Gramática (WritingTool)</value>
                 <value xml:lang="gl">Gramática</value>
                 <value xml:lang="es">Gramática (WritingTool)</value>
                 <value xml:lang="el">Γραμματική (WritingTool)</value>
@@ -499,6 +510,7 @@
                     <value xml:lang="da">Kontrollere tekst</value>
                     <value xml:lang="gl">Comprobar</value>
                     <value xml:lang="pt">Verificar</value>
+                    <value xml:lang="pt-BR">Verificar texto</value>
                     <value xml:lang="es">Revisar el texto</value>
                     <value xml:lang="be">Спраўдзіць правапіс</value>
                     <value xml:lang="eo">Kontroli tekston</value>
@@ -539,6 +551,7 @@
                     <value xml:lang="da">Kontroller dokumentet</value>
                     <value xml:lang="gl">Volver comprobar</value>
                     <value xml:lang="pt">Voltar a verificar</value>
+                    <value xml:lang="pt-BR">Verificar novamente</value>
                     <value xml:lang="es">Volver a revisar el texto</value>
                     <value xml:lang="be">Спраўдзіць дакумент зноў</value>
                     <value xml:lang="ast">Comprobar el testu otra vuelta</value>
@@ -566,6 +579,7 @@
                   <prop oor:name="Title" oor:type="xs:string">
                     <value/>
                     <value xml:lang="en-US">Refresh Check Results</value>
+                    <value xml:lang="pt-BR">Atualizar resultados da verificação</value>
                     <value xml:lang="de">Prüfergebnisse erneuern</value>
                     <value xml:lang="ru">Обновить результат проверки</value>
                     <value xml:lang="sv">Uppdatera språkgranskningspunkterna</value>
@@ -597,6 +611,7 @@
                     <value xml:lang="da">Indstillinger...</value>
                     <value xml:lang="gl">Configuración...</value>
                     <value xml:lang="pt">Configuração...</value>
+                    <value xml:lang="pt-BR">Opções...</value>
                     <value xml:lang="es">Configuración...</value>
                     <value xml:lang="be">Настаўленні...</value>
                     <value xml:lang="eo">Agordo...</value>
@@ -634,6 +649,7 @@
                     <value xml:lang="da">Om WritingTool</value>
                     <value xml:lang="gl">Sobre...</value>
                     <value xml:lang="pt">Sobre...</value>
+                    <value xml:lang="pt-BR">Sobre...</value>
                     <value xml:lang="es">Acerca de WritingTool</value>
                     <value xml:lang="be">Пра WritingTool</value>
                     <value xml:lang="eo">Pri...</value>
